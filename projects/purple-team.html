@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Purple Team Case File — Muhammad Talha | SOC Analyst</title>
+  <meta name="description" content="Purple Team case file featuring documented practical labs covering Active Directory Attack Detection, Enterprise SOC, Sigma Rules, Threat Hunting, and Web Security Hardening.">
+  <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+
+  <!-- ============ NAVBAR ============ -->
+  <nav class="navbar">
+    <div class="wrap">
+      <a href="../index.html" class="brand">TALHA<span>.SOC</span></a>
+      <div class="nav-right-group">
+        <div class="nav-links">
+          <a href="../index.html">Home</a>
+          <a href="../about.html">About</a>
+          <a href="../experience.html">Experience</a>
+          <div class="dropdown">
+            <span class="dropdown-trigger nav-links"><a href="featured.html" class="active">Projects ▾</a></span>
+            <div class="dropdown-menu">
+              <a href="featured.html">Featured Spotlight</a>
+              <a href="blue-team.html">Blue Team Case File</a>
+              <a href="purple-team.html" class="active">Purple Team Case File</a>
+              <a href="red-team.html">Red Team Case File</a>
+            </div>
+          </div>
+          <a href="../certifications.html">Certifications</a>
+          <a href="../progress.html">Progress</a>
+          <a href="../recommendations.html">Recommendations</a>
+          <a href="../contact.html">Contact</a>
+        </div>
+        <button id="mobile-toggle-btn" class="mobile-toggle-btn" aria-label="Toggle Navigation">☰</button>
+        <div class="nav-status">
+          <span class="status-dot"></span> Open to Work
+        </div>
+      </div>
+    </div>
+    <!-- Mobile Navigation Drawer -->
+    <div id="mobile-drawer" class="mobile-drawer">
+      <a href="../index.html">Home</a>
+      <a href="../about.html">About</a>
+      <a href="../experience.html">Experience</a>
+      <a href="featured.html">Featured Projects</a>
+      <a href="blue-team.html">Blue Team Case File</a>
+      <a href="purple-team.html" class="active">Purple Team Case File</a>
+      <a href="red-team.html">Red Team Case File</a>
+      <a href="../certifications.html">Certifications</a>
+      <a href="../progress.html">Progress</a>
+      <a href="../recommendations.html">Recommendations</a>
+      <a href="../contact.html">Contact</a>
+    </div>
+  </nav>
+
+  <!-- ============ MAIN CONTENT ============ -->
+  <div class="wrap">
+
+    <header class="page-header reveal-on-scroll">
+      <div class="eyebrow">
+        <span>05 / PURPLE TEAM CASE FILE</span>
+      </div>
+      <h1 class="page-title">Purple Team &amp; Detection Validation</h1>
+      <p class="page-intro">
+        Where offense meets defense. Documented case file of detection validation exercises testing custom Sigma and Wazuh rules against adversary emulation scripts. Click any project name or box to explore the full repository on GitHub.
+      </p>
+      <div style="margin-top: 18px; display: flex; gap: 12px; flex-wrap: wrap;">
+        <a href="https://github.com/mtalha27709-coder/Detection-Engineering-and-Purple-Team-Labs" target="_blank" rel="noopener" class="btn" style="background: #0284c7; border-color: #0284c7;">
+          View Purple Team Repository on GitHub ↗
+        </a>
+        <a href="https://www.linkedin.com/in/muhammad-talha-8617053b0/" target="_blank" rel="noopener" class="btn outline" style="color: #38bdf8; border-color: #38bdf8;">
+          LinkedIn Profile ↗
+        </a>
+      </div>
+    </header>
+
+    <div class="section-label">6 Documented Purple Team Practical Labs</div>
+
+    <div class="evidence-card reveal-on-scroll">
+      <div style="font-family: var(--font-mono); font-weight: 700; color: var(--accent-violet); font-size: 15px; margin-bottom: 6px;">
+        CASE FILE RECORD: PURPLE_TEAM_OPERATION_PRACTICALS (6 LABS)
+      </div>
+      <p style="color: var(--text-muted); font-size: 14px; margin-bottom: 16px;">
+        All 6 practical labs are hosted in the official <a href="https://github.com/mtalha27709-coder/Detection-Engineering-and-Purple-Team-Labs" target="_blank" rel="noopener" style="color: var(--accent-cyan); font-weight: 700;">Detection-Engineering-and-Purple-Team-Labs</a> repository.
+      </p>
+
+      <table class="evidence-table">
+        <thead>
+          <tr>
+            <th>ID</th>
+            <th>Project / Lab Name</th>
+            <th>Offense &amp; Defense Core Focus</th>
+            <th>Toolkit Used</th>
+            <th>GitHub Repo Link</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr onclick="window.open('https://github.com/mtalha27709-coder/Detection-Engineering-and-Purple-Team-Labs/tree/main/Active-Directory-Attack-Detection-Lab', '_blank')" style="cursor: pointer;">
+            <td style="font-family: var(--font-mono); color: var(--accent-violet);">PURPLE-01</td>
+            <td style="font-weight: 600; color: var(--text-main);">Active-Directory-Attack-Detection-Lab</td>
+            <td>Kerberoasting, Pass-the-Hash &amp; AD event log telemetry audit</td>
+            <td>Wazuh XML / Sysmon ID 4769</td>
+            <td><a href="https://github.com/mtalha27709-coder/Detection-Engineering-and-Purple-Team-Labs/tree/main/Active-Directory-Attack-Detection-Lab" target="_blank" rel="noopener" style="color: var(--accent-cyan);">View Code ↗</a></td>
+          </tr>
+          <tr onclick="window.open('https://github.com/mtalha27709-coder/Detection-Engineering-and-Purple-Team-Labs/tree/main/Enterprise-SOC-Purple-Team-Lab', '_blank')" style="cursor: pointer;">
+            <td style="font-family: var(--font-mono); color: var(--accent-violet);">PURPLE-02</td>
+            <td style="font-weight: 600; color: var(--text-main);">Enterprise-SOC-Purple-Team-Lab</td>
+            <td>Multi-node SOC pipeline, Atomic Red Team execution vs Splunk/Wazuh</td>
+            <td>Wazuh EDR / Splunk SIEM</td>
+            <td><a href="https://github.com/mtalha27709-coder/Detection-Engineering-and-Purple-Team-Labs/tree/main/Enterprise-SOC-Purple-Team-Lab" target="_blank" rel="noopener" style="color: var(--accent-cyan);">View Code ↗</a></td>
+          </tr>
+          <tr onclick="window.open('https://github.com/mtalha27709-coder/Detection-Engineering-and-Purple-Team-Labs/tree/main/Networking_Labs', '_blank')" style="cursor: pointer;">
+            <td style="font-family: var(--font-mono); color: var(--accent-violet);">PURPLE-03</td>
+            <td style="font-weight: 600; color: var(--text-main);">Networking_Labs</td>
+            <td>Purple team network traffic inspection &amp; IDS detection signature tuning</td>
+            <td>Wireshark / Suricata IDS</td>
+            <td><a href="https://github.com/mtalha27709-coder/Detection-Engineering-and-Purple-Team-Labs/tree/main/Networking_Labs" target="_blank" rel="noopener" style="color: var(--accent-cyan);">View Code ↗</a></td>
+          </tr>
+          <tr onclick="window.open('https://github.com/mtalha27709-coder/Detection-Engineering-and-Purple-Team-Labs/tree/main/Purple%20Team%20Detection%20Engineering', '_blank')" style="cursor: pointer;">
+            <td style="font-family: var(--font-mono); color: var(--accent-violet);">PURPLE-04</td>
+            <td style="font-weight: 600; color: var(--text-main);">Purple Team Detection Engineering</td>
+            <td>Sigma rule authoring, YARA signature creation &amp; false positive tuning</td>
+            <td>Sigma CLI / YARA</td>
+            <td><a href="https://github.com/mtalha27709-coder/Detection-Engineering-and-Purple-Team-Labs/tree/main/Purple%20Team%20Detection%20Engineering" target="_blank" rel="noopener" style="color: var(--accent-cyan);">View Code ↗</a></td>
+          </tr>
+          <tr onclick="window.open('https://github.com/mtalha27709-coder/Detection-Engineering-and-Purple-Team-Labs/tree/main/Threat-Hunting-Project', '_blank')" style="cursor: pointer;">
+            <td style="font-family: var(--font-mono); color: var(--accent-violet);">PURPLE-05</td>
+            <td style="font-weight: 600; color: var(--text-main);">Threat-Hunting-Project</td>
+            <td>Sysmon telemetry correlation, Volatility 3 memory dumps &amp; SPL queries</td>
+            <td>Volatility 3 / Splunk SPL</td>
+            <td><a href="https://github.com/mtalha27709-coder/Detection-Engineering-and-Purple-Team-Labs/tree/main/Threat-Hunting-Project" target="_blank" rel="noopener" style="color: var(--accent-cyan);">View Code ↗</a></td>
+          </tr>
+          <tr onclick="window.open('https://github.com/mtalha27709-coder/Detection-Engineering-and-Purple-Team-Labs/tree/main/User%20Management%20System%20Security%20Hardening%20Lifecycle', '_blank')" style="cursor: pointer;">
+            <td style="font-family: var(--font-mono); color: var(--accent-violet);">PURPLE-06</td>
+            <td style="font-weight: 600; color: var(--text-main);">User Management System Security Hardening Lifecycle</td>
+            <td>Web security assessment, SQLi/XSS fixes, JWT auth &amp; CSP headers</td>
+            <td>Node.js / Express / MongoDB</td>
+            <td><a href="https://github.com/mtalha27709-coder/Detection-Engineering-and-Purple-Team-Labs/tree/main/User%20Management%20System%20Security%20Hardening%20Lifecycle" target="_blank" rel="noopener" style="color: var(--accent-cyan);">View Code ↗</a></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <!-- FOOTER -->
+    <footer>
+      <div>
+        <strong style="color: var(--text-main);">Muhammad Talha</strong> — SOC Analyst Portfolio
+      </div>
+      <div>
+        <a href="../index.html">Home</a> · 
+        <a href="https://www.linkedin.com/in/muhammad-talha-8617053b0/" target="_blank" rel="noopener">LinkedIn Profile</a> · 
+        <a href="https://github.com/mtalha27709-coder/Detection-Engineering-and-Purple-Team-Labs" target="_blank" rel="noopener">GitHub Purple Team Repo</a> · 
+        <a href="../contact.html">Contact</a>
+      </div>
+    </footer>
+
+  </div>
+
+  <script src="../script.js"></script>
+</body>
+</html>
