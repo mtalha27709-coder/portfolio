@@ -9,13 +9,13 @@
   <meta property="og:title" content="Muhammad Talha | SOC Analyst and Detection Engineer">
   <meta property="og:description" content="Security labs, detection rules, and VerdictIR, a tool that checks whether an alert is real.">
   <meta property="og:url" content="https://mtalha27709-coder.github.io/portfolio/">
-  <meta property="og:image" content="https://mtalha27709-coder.github.io/portfolio/assets/verdictir.jpg">
+  <meta property="og:image" content="https://mtalha27709-coder.github.io/portfolio/assets/verdictir-overview.png">
   <link rel="canonical" href="https://mtalha27709-coder.github.io/portfolio/">
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23173b40'/%3E%3Cpath d='M8 10h16M16 10v13' stroke='white' stroke-width='3.5' stroke-linecap='round'/%3E%3C/svg%3E">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;700&display=swap">
-  <link rel="stylesheet" href="style.css?v=2">
+  <link rel="stylesheet" href="style.css?v=3">
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
@@ -37,7 +37,7 @@
         <p class="lead">I'm Muhammad Talha, a SOC analyst and detection engineer in Pakistan. I work with Wazuh, Splunk and Sysmon, and I build the labs and tools I test my detections on.</p>
         <p class="actions">
           <a class="button" href="mailto:mtalha27709@gmail.com">Email me</a>
-          <a class="button quiet" href="https://github.com/mtalha27709-coder/Resume/blob/main/Muhammad_Talha_Detection_Engineer_Resume.pdf">View resume</a>
+          <a class="button quiet" href="cv/Muhammad_Talha_CV.pdf">View CV</a>
         </p>
         <p class="note">Open to SOC analyst, detection engineer and threat hunter roles, remote or in Pakistan.</p>
       </div>
@@ -53,18 +53,26 @@
         <div>
           <p>It takes alerts from Wazuh and Splunk, filters out repeats and noise, then asks a read-only agent what really happened. Each alert ends as a false positive, a true positive or needs review, with a severity and the story behind it.</p>
           <p class="tech">Python, Go, React, SQLite. The filter is adapted from the open-source AiSOC project.</p>
-          <a class="button light" href="https://github.com/mtalha27709-coder/proofence">See it on GitHub</a>
+          <a class="button light" href="https://github.com/mtalha27709-coder">View my GitHub</a>
         </div>
       </div>
       <figure>
-        <img src="assets/verdictir.jpg" width="1600" height="1124" loading="lazy" alt="An alert in VerdictIR marked as a true positive, showing what happened before, during and after it">
-        <figcaption>One alert, explained. Demo data, shown under the project's earlier name, Proofence.</figcaption>
+        <img src="assets/verdictir-overview.png" width="1356" height="594" loading="lazy" alt="VerdictIR overview: 131 incoming alerts, 101 filtered out, 30 verified">
+        <figcaption>131 alerts came in. The filter took out 101, and 30 were left to verify.</figcaption>
       </figure>
     </section>
 
     <section class="band">
       <h2>Selected projects</h2>
       <ul class="projects">
+        <li class="wide">
+          <div>
+            <h3><a href="https://github.com/mtalha27709-coder/proofence">Proofence</a></h3>
+            <p>The project that became VerdictIR. The repository has the code, the documentation and the downloads for checking Wazuh alerts on the machine itself.</p>
+            <p class="tech">Python, Go, React</p>
+          </div>
+          <img src="assets/verdictir.jpg" width="1600" height="1124" loading="lazy" alt="A Proofence alert marked as a true positive, with demo data">
+        </li>
         <li>
           <h3><a href="https://github.com/mtalha27709-coder/Detection-Engineering-and-Purple-Team-Labs/tree/main/Active-Directory-Attack-Detection-Lab">Active Directory attack and detection</a></h3>
           <p>Ran BloodHound, Kerberoasting, Pass-the-Hash and DCSync against my own domain, then investigated the traces they left in Windows logs.</p>
@@ -96,6 +104,10 @@
     <section class="band tint" id="experience">
       <h2>Experience</h2>
       <ol class="jobs">
+        <li>
+          <div><h3>Red Team Intern</h3><p class="tech">Cyberster, November 2026 to present</p></div>
+          <p>Solved and reported 25 web security labs, from SQL injection to broken access control, with Burp Suite.</p>
+        </li>
         <li>
           <div><h3>Blue Team Intern, SOC and DFIR</h3><p class="tech">Cyberster, 3 months, 2026</p></div>
           <p>Deployed Wazuh with Windows and Linux agents, triaged alerts, and worked forensic cases with FTK Imager and Autopsy.</p>
