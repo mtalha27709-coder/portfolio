@@ -50,7 +50,7 @@ nav { display: flex; gap: 28px; }
 .feature .tech, .feature figcaption { color: #b9cfce; }
 .split, .columns { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 40px clamp(32px, 6vw, 88px); }
 .split .lead, .split .tech { margin-top: 16px; }
-.split .actions { margin: 24px 0 0; }
+.split .actions, .projects .actions { margin: 24px 0 0; }
 figure { margin-top: 48px; }
 figure img { width: 100%; border-radius: 12px; }
 figcaption { margin-top: 12px; }

@@ -15,7 +15,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;700&display=swap">
-  <link rel="stylesheet" href="style.css?v=4">
+  <link rel="stylesheet" href="style.css?v=5">
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
@@ -47,21 +47,18 @@
     <section class="band feature" id="work">
       <div class="split">
         <div>
-          <h2>VerdictIR</h2>
-          <p class="lead">Is this alert real? VerdictIR checks on the machine itself and answers with evidence.</p>
+          <h2>Hisar XDR</h2>
+          <p class="lead">A security platform for small companies and for providers with many clients.</p>
         </div>
         <div>
-          <p>It takes alerts from Wazuh and Splunk, filters out repeats and noise, then asks a read-only agent what really happened. Each alert ends as a false positive, a true positive or needs review, with a severity and the story behind it.</p>
-          <p class="tech">Python, Go, React, SQLite. The filter is adapted from the open-source AiSOC project.</p>
-          <p class="actions">
-            <a class="button light" href="https://github.com/mtalha27709-coder/VerdictIR-Community-Windows">VerdictIR for Windows</a>
-            <a class="button light" href="https://github.com/mtalha27709-coder/VerdictIR-Community-Linux">VerdictIR for Linux</a>
-          </p>
+          <p>It brings device monitoring, incidents and response playbooks into one dashboard. The agent is designed to stop clear attacks such as ransomware by itself. Bigger steps, like isolating a device, wait for an admin. Version 2.0 is in testing.</p>
+          <p class="tech">Python, C, JavaScript, SQLite, Sigma, YARA</p>
+          <p class="actions"><a class="button light" href="mailto:mtalha27709@gmail.com?subject=Hisar%20XDR">Contact me for more info</a></p>
         </div>
       </div>
       <figure>
-        <img src="assets/verdictir-overview.png" width="1356" height="594" loading="lazy" alt="VerdictIR overview: 131 incoming alerts, 101 filtered out, 30 verified">
-        <figcaption>131 alerts came in. The filter took out 101, and 30 were left to verify.</figcaption>
+        <img src="assets/hisar-dashboard.jpg" width="1264" height="628" loading="lazy" alt="Hisar XDR dashboard: the steps of an attack, actions waiting for approval and MITRE ATT&amp;CK coverage">
+        <figcaption>The dashboard with a sample attack: each step in order, and the actions that wait for approval.</figcaption>
       </figure>
     </section>
 
@@ -70,22 +67,23 @@
       <ul class="projects">
         <li class="wide">
           <div>
+            <h3>VerdictIR</h3>
+            <p>Is this alert real? VerdictIR takes alerts from Wazuh and Splunk, filters out repeats and noise, then asks a read-only agent what really happened. Each alert gets a verdict, a severity and the evidence.</p>
+            <p class="tech">Python, Go, React, SQLite. The filter is adapted from the open-source AiSOC project.</p>
+            <p class="actions">
+              <a class="button quiet" href="https://github.com/mtalha27709-coder/VerdictIR-Community-Windows">VerdictIR for Windows</a>
+              <a class="button quiet" href="https://github.com/mtalha27709-coder/VerdictIR-Community-Linux">VerdictIR for Linux</a>
+            </p>
+          </div>
+          <img src="assets/verdictir-overview.png" width="1356" height="594" loading="lazy" alt="VerdictIR overview: 131 incoming alerts, 101 filtered out, 30 verified">
+        </li>
+        <li class="wide">
+          <div>
             <h3><a href="https://github.com/mtalha27709-coder/proofence">Proofence</a></h3>
             <p>The project that became VerdictIR. The repository has the code, the documentation and the downloads for checking Wazuh alerts on the machine itself.</p>
             <p class="tech">Python, Go, React</p>
           </div>
           <img src="assets/verdictir.jpg" width="1600" height="1124" loading="lazy" alt="A Proofence alert marked as a true positive, with demo data">
-        </li>
-        <li class="wide">
-          <div>
-            <h3>Hisar XDR</h3>
-            <p>A security platform for small companies and for providers with many clients. It brings device monitoring, incidents and response playbooks into one dashboard.</p>
-            <p class="tech">Python, C, JavaScript, SQLite, Sigma, YARA</p>
-          </div>
-          <div>
-            <p>The agent is designed to stop clear attacks such as ransomware by itself. Bigger steps, like isolating a device, wait for an admin. Version 2.0 is in testing.</p>
-            <p><strong>Contact me for more info.</strong></p>
-          </div>
         </li>
         <li>
           <h3><a href="https://github.com/mtalha27709-coder/Detection-Engineering-and-Purple-Team-Labs/tree/main/Active-Directory-Attack-Detection-Lab">Active Directory attack and detection</a></h3>
